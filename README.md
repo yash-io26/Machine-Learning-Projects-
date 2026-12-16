@@ -54,4 +54,4 @@ Python, pandas, numpy, scikit-learn, Jupyter Notebook
 
 ## About me
 
-<YOUR NAME> | [GitHub](https://github.com/yash-io26)
+Yash | [GitHub](https://github.com/yash-io26)
